@@ -1,5 +1,5 @@
-// Clé publiable uniquement. Ne jamais placer la clé secrète (sb_secret_) ici.
+// Clé anon uniquement. Ne jamais placer la clé service_role ici.
 window.CLINIC_SUPABASE_CONFIG = {
   url: 'https://rpnrbxiulhajdhgjvonu.supabase.co',
-  anonKey: 'sb_publishable_GcjY7KvHAtspz0oV_z9LaA_7Gb4w6rv'
+  anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJwbnJieGl1bGhhamRoZ2p2b251Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY0MDE0NDksImV4cCI6MjExMTk3NzQ0OX0.1wR9rtWSpoou578QtCQAinYOWs7JGk684UII4laVZPo'
 };
